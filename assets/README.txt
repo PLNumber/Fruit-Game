@@ -1,0 +1,1 @@
+아이콘을 사용할 경우 icon.ico 파일을 이 폴더에 넣고 package.json build.win.icon 설정을 추가하세요.
